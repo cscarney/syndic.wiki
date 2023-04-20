@@ -1,8 +1,6 @@
 # Automation Engine
-> **Note** This document describes a feature which has not yet been released. You can test it if you are running a build from the `master` branch.
-**The format is subject to change until the feature is released.**
 
-Syndic contains experimental support for automatically performing actions when new articles arrive. There is not currently a UI for this feature, so you will need to manually create an `automation.json` file in your application directory.
+Syndic contains **experimental** support for automatically performing actions when new articles arrive. There is not currently a UI for this feature, so you will need to manually create an `automation.json` file in your application directory.
 
 If Syndic is installed on your local system, you should probably place this file in `~/.local/share/syndic/syndic`. If Syndic is running in a flatpak container, you should place this file in `~/.var/app/com.rocksandpaper.syndic/data/syndic/syndic`.
 
