@@ -12,6 +12,19 @@ This option is intended for feeds that do not provide useful article content. Sy
 
 Loading web content requires you to have an active internet connection at the time the article is opened. If you plan on reading articles offline, you can modify the behavior of this feature by selecting "Download web content for offline viewing" in the global settings.
 
+### Fetch updates
+
+This controls whether, and how often, this feed is updated. The default is "Use global setting", which will fall back to the value from the application settings.
+
+This setting only affects scheduled updates. Manual updates (including the global "Fetch updates on application start" setting) will still be triggered even if you select "Never".
+
+### Delete old items
+
+This controls whether old items from this feed are removed from your collection, and how old an item has to be before it is deleted. The default is "Use global setting", which will fall back to the value from the application settings.
+
+Starred items are never deleted, regardless of this setting.
+
+
 ## Global Options that Affect Updates
 
 These options are found under the "Settings" page at the bottom of the sidebar.
