@@ -8,9 +8,9 @@ These options can be configured when adding a new feed, or they can be updated b
 
 ### Always load web content
 
-This option is intended for feeds that do not provide useful article content. Syndic will attempt to extract article content from the web whenever an article from this feed is opened for the first time. If Syndic fails to get article content from the web, it will fall back to the feed content.
+This option is intended for feeds that do not provide useful article content. When this option is enabled, Syndic will attempt to extract article content from the web whenever an article from this feed is opened for the first time. If Syndic fails to get article content from the web, it will fall back to the feed content.
 
-Loading web content requires you to have an active internet connection at the time the article is opened. If you plan on reading articles offline, you can modify the behavior of this feature by selecting "Download web content for offline viewing" in the global settings.
+Loading web content requires you to have an active internet connection while reading articles. If you plan on reading articles offline, you can modify the behavior of this feature by selecting "Download web content for offline viewing" in the global settings.
 
 ### Fetch updates
 
@@ -47,7 +47,9 @@ When this option is enabled, Syndic will attempt to configure its background ser
 
 ### Download web content for offline viewing
 
-This setting is intended for people who want to read articles offline. It only affects feeds that are set to "Always load web content". With this option enabled, Syndic will attempt to download the web content for every new article in the feed each time the feed is updated. Otherwise, web content is loaded on-demand when the article is opened.
+This setting is intended for people who want to read articles offline. It only affects feeds that are set to "Always load web content". With this option enabled, Syndic will attempt to download the web content for every article at update-time rather than on-demand when opening an article.
+
+Enabling this behavior may trigger server-side security measures on some sites. If Syndic fails to load web content during the feed update, it will fall back to loading content on-demand (as it would if this option were not enabled).
 
 ### Delete old items
 
