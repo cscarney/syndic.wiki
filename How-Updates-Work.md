@@ -10,9 +10,9 @@ Loading web content requires you to have an active internet connection while rea
 
 ### Fetch updates
 
-This controls whether, and how often, this feed is updated. The default is "Use global setting", which will fall back to the value from the application settings.
+This controls whether, and how often, updates are scheduled for this feed. The default is "Use global setting", which will fall back to the value from the application settings.
 
-This setting only affects scheduled updates. Other updates, including manual refreshes and the "Fetch updates on application start" setting, will still be triggered even if you select "Never".
+This setting only affects *scheduled* updates. Unscheduled updates, including manual refreshes and the "Fetch updates on application start" setting, can still be triggered even if you select "Never".
 
 ### Delete old items
 
