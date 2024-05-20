@@ -1,7 +1,3 @@
-# How Feed Updates Work
-
-Syndic periodically downloads an RSS or Atom feed from each site in your collection. If you add a feed using a URL that points to a web site rather than a feed, Syndic will parse the content of the web site looking for feed links. If a feed is found, the URL is updated to point to the feed.
-
 ## Per-feed update settings
 
 These options can be configured when adding a new feed, or they can be updated by choosing the "Edit..." option in the overflow menu of the feed page.
