@@ -10,7 +10,7 @@ These options can be configured when adding a new feed, or they can be updated b
 
 This option is intended for feeds that do not provide useful article content. When this option is enabled, Syndic will attempt to extract article content from the web whenever an article from this feed is opened for the first time. If Syndic fails to get article content from the web, it will fall back to the feed content.
 
-Loading web content requires you to have an active internet connection while reading articles. If you plan on reading articles offline, you can modify the behavior of this feature by selecting "Download web content for offline viewing" in the global settings.
+Loading web content requires you to have an active internet connection. If you plan on reading articles offline, you can modify the behavior of this feature by selecting "Download web content for offline viewing" in the global settings.
 
 ### Fetch updates
 
