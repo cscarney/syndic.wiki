@@ -49,6 +49,6 @@ Enabling this behavior may trigger server-side security measures on some sites. 
 
 ### Delete old items
 
-This setting controls whether old items are deleted, and how old an item has to be before it is deleted from your collection. It provides a default expiration policy that can be overridden by per-feed settings.
+This setting controls whether old items are deleted from your collection, and how old an item has to be before it is deleted. It provides a default expiration policy that can be overridden by per-feed settings.
 
 Starred items are never deleted, regardless of this setting.
