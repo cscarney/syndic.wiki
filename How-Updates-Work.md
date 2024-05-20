@@ -1,3 +1,7 @@
+Online publishers provide RSS and Atom files (called "feeds") that list their new articles in a machine-readable form. Sources are added to Syndic using URLs that points to these feeds. Syndic periodically downloads these files in order to add new content to your collection.
+
+Syndic offers several settings that allow you to control the update-checking behavior.
+
 ## Per-feed update settings
 
 These options can be configured when adding a new feed, or they can be updated by choosing the "Edit..." option in the overflow menu of the feed page.
@@ -27,9 +31,7 @@ These options are found under the "Settings" page at the bottom of the sidebar.
 
 ### Fetch updates on application start
 
-This will trigger an update on every feed every time the application is launched, regardless of whether the feed has been updated recently. This is particularly useful if you do not have Syndic configured to run in the background. 
-
-Feeds that were scheduled to update while the application was not running will always update when the application starts, regardless of this setting.
+This will trigger an update on every feed every time the application is launched, even if the feed has not reached its scheduled update time. This is particularly useful if you do not have Syndic configured to run in the background, or if you only use Syndic rarely.
 
 ### Fetch updates automatically every (n) minutes
 
@@ -37,9 +39,7 @@ This setting controls whether, and how often, feeds are checked for updates. Thi
 
 ### Run in background
 
-This setting controls whether Syndic continues checking for updates when the application window is closed. If this option is enabled, Syndic will run in the background and continue performing scheduled updates. If your desktop configuration supports system tray icons, an icon will be displayed in the system tray that will allow you to open the application window or quit the application.
-
-When this option is enabled, Syndic will attempt to configure its background service (`syndic --background`) to launch when you log in to your desktop session.
+This setting controls whether Syndic continues checking for updates when the application window is closed. If this option is enabled, Syndic will run in the background and continue performing scheduled updates. If your desktop configuration supports system tray icons, an icon will be displayed in the system tray to indicate that the background service is running.
 
 ### Download web content for offline viewing
 
