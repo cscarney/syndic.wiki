@@ -1,3 +1,5 @@
+***NOTE*** This page describes unreleased features and may not apply to the current version of Syndic.
+
 Syndic allows you to download the full content of articles directly from their source websites, 
 even when the feed only provides summaries. This provides a consistent reading experience within
 the application and allows articles to be read offline. Syndic's web content feature works much
