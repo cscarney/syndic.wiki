@@ -1,9 +1,3 @@
-> ***NOTE*** This page describes features that have not yet been released and may not apply to the current version of Syndic
-
-# Web Content in Syndic
-
-## When to use web content
-
 Syndic allows you to download the full content of articles directly from their source websites, 
 even when the feed only provides summaries. This provides a consistent reading experience within
 the application and allows articles to be read offline. Syndic's web content feature works much
