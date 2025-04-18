@@ -28,7 +28,7 @@ Any article can be viewed with its web content on demand:
 fails to process the page, it will fall back to the feed content.
 4. When showing web content, the article menu will also have a "Reload Web Content" option.
 
-### Add a feed that uses web content
+## Add a feed that uses web content
 
 To enable web content for a newly-added feed, select the "Always load web content" box on the Add Content page.
 With this option enabled, Syndic will open every article from that feed in web content mode.
